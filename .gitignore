@@ -1,0 +1,11 @@
+# Secrets and local data: never published
+.env
+core/data/
+node_modules/
+
+# Build output, caches and editor settings
+app/build/
+app/android/build/
+app/android/.kotlin/
+.vscode/
+*.log

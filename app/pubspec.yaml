@@ -1,0 +1,47 @@
+name: hamagara
+description: "Hamagara: Claude Code calls your phone."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_callkit_incoming: ^3.1.6
+  flutter_foreground_task: ^10.0.0
+  flutter_local_notifications: ^22.3.3
+  http: ^1.6.0
+  shared_preferences: ^2.5.6
+  speech_to_text: ^7.4.0
+  uuid: ^4.6.0
+  web_socket_channel: ^3.0.3
+  crypto: ^3.0.6
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Shrikhand
+      fonts:
+        - asset: fonts/Shrikhand-Regular.ttf
+    - family: ArchivoBlack
+      fonts:
+        - asset: fonts/ArchivoBlack-Regular.ttf
+    - family: SpaceMono
+      fonts:
+        - asset: fonts/SpaceMono-Regular.ttf
+        - asset: fonts/SpaceMono-Bold.ttf
+          weight: 700
+    - family: Caveat
+      fonts:
+        - asset: fonts/Caveat-SemiBold.ttf
+          weight: 600

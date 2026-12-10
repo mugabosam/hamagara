@@ -1,0 +1,5 @@
+# Shell scripts and Asterisk/systemd config run on Linux: keep LF line endings.
+* text=auto eol=lf
+# Windows batch files need CRLF.
+*.cmd text eol=crlf
+*.bat text eol=crlf
